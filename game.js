@@ -1,7 +1,8 @@
 // Inicializar Kaboom
 kaboom({
     global: true,
-    fullscreen: false,
+    width: 640,
+    height: 480,
     scale: 2,
     debug: true,
     canvas: document.querySelector("#game"),
